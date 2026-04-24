@@ -1,0 +1,12 @@
+/fonts/NewEddy-Display.woff
+/fonts/NewEddy-Display.woff2
+/fonts/SuisseIntl-Bold-WebS.woff
+/fonts/SuisseIntl-Bold-WebS.woff2
+/fonts/SuisseIntl-BoldItalic-WebS.woff.woff
+/fonts/SuisseIntl-BoldItalic-WebS.woff.woff2
+/fonts/SuisseIntl-Light-WebS.woff
+/fonts/SuisseIntl-Light-WebS.woff2
+/fonts/SuisseIntl-Regular-WebS.woff
+/fonts/SuisseIntl-Regular-WebS.woff2
+/fonts/SuisseIntl-RegularItalic-WebS.woff.woff
+/fonts/SuisseIntl-RegularItalic-WebS.woff.woff2
